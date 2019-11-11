@@ -11,6 +11,6 @@
 - Here come the formula that give us the relative width of the target element:\
 `target ÷ context = result`
 
-2. **Media Queries**: 
+2. **Media Queries**: It is an extension to media types
 3. **Flexible Media**:
 
