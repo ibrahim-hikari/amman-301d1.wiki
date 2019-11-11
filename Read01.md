@@ -7,6 +7,10 @@
 - **Mobile:** this one is different, in common you are going to build a new website for mobile user.
 
 ### There is three main component of the the responsive web design:
-1. Flexible Layouts:
-1. Media Queries:
-1.Flexible Media:
+1. **Flexible Layouts**: This component is about building the layout using flexible grids, which are built using relative length units. These relative lengths will be used to declare grid property values such as width,margin, or padding. 
+- Here come the formula that give us the relative width of the target element: 
+`target ÷ context = result`
+
+2. **Media Queries**: 
+3. **Flexible Media**:
+
