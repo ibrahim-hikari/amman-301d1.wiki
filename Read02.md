@@ -45,4 +45,4 @@ $(function(){
 
 - The pair programming will help you improve your social skills and the communication one, it also will give you an access to another source of information, and that is human experiences
 
-## [See Read02 on wiki](https://github.com/ibrahim-hikari/amman-301d1/wiki/Read02)
+# [See Read02 on wiki](https://github.com/ibrahim-hikari/amman-301d1/wiki/Read02)
