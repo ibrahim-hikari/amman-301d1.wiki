@@ -44,3 +44,5 @@ $(function(){
 - Pair programming in short is two persons work on the same code, this will help to get a better, easier, and faster code working, the way to use pair coding is one of the pair should be the driver and the other will be the navigator; the driver do the coding and the navigator tell him/her what and how to do.
 
 - The pair programming will help you improve your social skills and the communication one, it also will give you an access to another source of information, and that is human experiences
+
+[See Read02 on wiki](https://github.com/ibrahim-hikari/amman-301d1/wiki/Read02)
