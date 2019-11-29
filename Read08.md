@@ -4,4 +4,4 @@
 
 ## Relational databases
 - it represents a collection of related tables, these are similar to an excel sheet with a fixed number of named columns and number of rows of data.
-![Congrats](https://drive.google.com/file/d/1MMkub0lx1-6-rGuGt38qRHs8YxzeCBXq/view?usp=sharing)
+![Congrats](https://drive.google.com/open?id=1MMkub0lx1-6-rGuGt38qRHs8YxzeCBXq)
