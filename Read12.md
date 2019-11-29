@@ -14,4 +14,4 @@
 </body>
 </html>
 ```
-# [See Read 12 on wiki ](asd)
+# [See Read12 on wiki ](https://github.com/ibrahim-hikari/amman-301d1/wiki/Read12)
