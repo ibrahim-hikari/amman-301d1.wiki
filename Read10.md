@@ -38,3 +38,5 @@ greeting();
 - **Debugging:**
 
 To debug your JS code, the easiest and maybe the most common way its to simply console.log() the variables you want to check.
+
+# [See Read08 on wiki](https://github.com/ibrahim-hikari/amman-301d1/wiki/Read10)
